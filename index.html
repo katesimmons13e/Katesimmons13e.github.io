@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kate Simmons — professional and academic portfolio spanning information systems, business analytics, entrepreneurship, technology, and research.">
+  <meta name="theme-color" content="#23374d">
+  <title>Kate Simmons | Professional Portfolio</title>
+  <style>
+    :root{--ink:#172839;--navy:#23374d;--navy-deep:#14283d;--muted:#526173;--paper:#f7f8fa;--line:#dce2e8;--white:#fff;--accent:#a9bed0;--radius:14px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;font-size:15px}
+    a{color:inherit}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #6e9cc5;outline-offset:3px}
+    .skip{position:absolute;top:-100px;left:1rem;padding:.6rem 1rem;background:#fff;color:var(--navy);z-index:100}.skip:focus{top:1rem}
+    .wrap{max-width:1160px;margin:0 auto;padding:0 32px}.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:700;text-decoration:none;letter-spacing:-.55px;color:var(--navy)}
+    nav{display:flex;align-items:center;gap:28px;flex-wrap:wrap}nav a{font-size:13px;font-weight:650;text-decoration:none;color:var(--muted)}nav a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:5px}.nav-contact{border:1px solid var(--navy);border-radius:7px;padding:7px 13px;color:var(--navy)}
+    .hero{background:var(--white);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding-top:78px;padding-bottom:78px}.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin:0 0 14px}
+    h1,h2,h3,p{margin-top:0}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,6vw,78px);line-height:1.04;letter-spacing:-.05em;margin-bottom:18px;color:var(--navy)}.subtitle{font-size:clamp(18px,2.5vw,27px);font-weight:550;line-height:1.35;letter-spacing:-.025em;margin-bottom:18px}.intro{max-width:590px;font-size:16px;color:var(--muted);margin-bottom:26px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px}.button{border-radius:8px;display:inline-flex;gap:12px;align-items:center;justify-content:center;font-weight:700;font-size:14px;padding:11px 18px;border:1px solid var(--navy);text-decoration:none}.button-primary{background:var(--navy);color:#fff}.button-primary:hover{background:var(--navy-deep)}.button-secondary{background:transparent;color:var(--navy)}.button-secondary:hover{background:var(--paper)}
+    .credentials{background:var(--navy);color:#fff;border-radius:var(--radius);padding:30px 32px;box-shadow:0 12px 40px #23374d12}.credentials h2{font-family:Georgia,serif;font-size:26px;line-height:1.25;letter-spacing:-.03em;margin:4px 0 18px;font-weight:500}.credentials .eyebrow{color:#c7d7e5;font-size:11px}.degree{padding:15px 0;border-top:1px solid #587087}.degree strong{display:block;font-size:16px;line-height:1.35}.degree span{font-size:13px;color:#d2dfeb}.quant{display:flex;gap:16px;align-items:center;padding-top:20px;border-top:1px solid #587087}.quant b{font-size:38px;line-height:1;letter-spacing:-.05em;font-weight:650}.quant span{font-size:13px;color:#d2dfeb;line-height:1.4}
+    section.content-section{padding:54px 0}section.content-section+section.content-section{border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:22px}h2.section-title{font-family:Georgia,"Times New Roman",serif;font-size:36px;font-weight:500;letter-spacing:-.04em;line-height:1.2;margin:0;color:var(--navy)}.section-note{font-size:14px;color:var(--muted);margin:5px 0 0}
+    .controls{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}.filters{display:flex;flex-wrap:wrap;gap:7px}.filter{border:1px solid var(--line);background:white;color:var(--navy);padding:7px 12px;border-radius:7px;font-size:13px;font-weight:650;transition:background .12s}.filter[aria-pressed="true"]{background:var(--navy);color:white;border-color:var(--navy)}.filter:hover:not([aria-pressed="true"]){background:#e9eff4}
+    .search{display:flex;align-items:center;gap:9px;border:1px solid #cbd5df;background:#fff;border-radius:8px;padding:8px 12px;min-width:230px;flex:0 1 265px}.search input{border:0;min-width:0;width:100%;background:none;color:var(--ink);outline:none!important}.search:focus-within{outline:3px solid #8eadc8;outline-offset:2px}.search svg{flex-shrink:0;color:var(--muted)}
+    .result-count{color:var(--muted);font-size:13px;margin:0 0 13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:22px;min-width:0;scroll-margin-top:90px;transition:border-color .15s,box-shadow .15s}.project:hover{border-color:#aabbc9;box-shadow:0 5px 18px #23374d09}.project-meta{display:flex;align-items:center;gap:6px;margin-bottom:12px;color:var(--muted);font-size:11px;font-weight:650;line-height:1.3}.project-meta time{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}.category-mark{width:7px;height:7px;border-radius:50%;background:#385d7b;flex-shrink:0}.category-mark.strategy{background:#8b6c39}.category-mark.research{background:#626c5c}
+    .project h3{margin:0 0 5px;font-family:Georgia,"Times New Roman",serif;font-size:23px;font-weight:600;line-height:1.25;letter-spacing:-.025em;color:var(--navy)}.course{font-size:12px;color:var(--muted);margin-bottom:13px}.project-summary{font-size:14px;line-height:1.64;color:#35485a;margin:0 0 17px}.tags{list-style:none;padding:0;margin:auto 0 0;display:flex;flex-wrap:wrap;gap:5px}.tags li{font-size:11px;line-height:1.3;padding:4px 7px;background:#edf1f5;border-radius:4px;color:#364e64}.project-link{display:inline-flex;align-items:center;gap:5px;color:#234e72;font-size:13px;font-weight:650;text-decoration:none;margin-top:16px}.project-link:hover{text-decoration:underline}.project-link span{font-size:16px}.project[hidden]{display:none}.empty{padding:38px;text-align:center;border:1px dashed #aab8c6;border-radius:var(--radius);color:var(--muted)}
+    .experience-list{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:0 25px}.entry{display:grid;grid-template-columns:minmax(0,1fr) 195px;gap:20px;padding:22px 0;align-items:start}.entry+.entry{border-top:1px solid var(--line)}.entry h3{font-size:18px;margin:0 0 2px;color:var(--navy)}.entry .role{font-size:13px;font-weight:650;color:#435c72;margin:0 0 7px}.entry p:last-child{font-size:14px;color:var(--muted);margin:0}.entry time{text-align:right;font-size:13px;color:var(--muted);white-space:nowrap}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.education-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:22px}.education-card h3{font-size:18px;color:var(--navy);margin:0 0 7px}.education-card p{font-size:14px;color:var(--muted);margin:0 0 7px}.education-card p:last-child{margin:0}.education-card .institution{font-size:13px;font-weight:650}.education-card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+    .footer{background:var(--navy-deep);color:white;padding:42px 0}.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer h2{font-family:Georgia,serif;font-size:30px;font-weight:500;margin:0 0 4px}.footer p{color:#cbd9e5;margin:0;font-size:14px}.footer-links{display:flex;flex-wrap:wrap;gap:10px}.footer .button{border-color:#92a9bd;color:white}.footer .button:hover{background:#30465b}
+    @media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-grid{gap:36px;padding-top:54px;padding-bottom:54px}.wrap{padding:0 24px}nav{gap:15px}}
+    @media (max-width:680px){.wrap{padding:0 19px}.nav{padding:12px 0;min-height:0;align-items:flex-start;flex-direction:column;gap:7px}.brand{font-size:22px}nav{gap:14px}nav a{font-size:12px}.nav-contact{border:0;padding:0}.hero-grid{grid-template-columns:1fr;gap:27px;padding-top:38px;padding-bottom:38px}h1{font-size:52px}.intro{font-size:15px}.credentials{padding:23px}.grid,.education-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column;gap:3px}.section-title{font-size:30px!important}.controls{align-items:stretch;gap:10px}.search{flex:1 1 100%}.filters{gap:6px}.filter{font-size:12px;padding:7px 10px}.project{padding:19px}.entry{display:flex;flex-direction:column;gap:2px}.entry time{order:-1;text-align:left}.experience-list{padding:0 19px}.footer{padding:30px 0}section.content-section{padding:36px 0}html{scroll-padding-top:105px}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#top">Kate Simmons</a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact</a></nav>
+  </div></header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Professional & academic portfolio</p>
+        <h1 id="hero-title">Kate Simmons</h1>
+        <p class="subtitle">Business, technology & quantitative analysis.</p>
+        <p class="intro">Multidisciplinary business and technology professional with experience in full-stack development, business operations, entrepreneurship, and data analytics. Explore my academic and professional work across information systems, strategic research, and product development.</p>
+        <div class="actions"><a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="https://www.linkedin.com/in/kate-simmons13e" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="credentials" aria-label="Education highlights">
+        <p class="eyebrow">University of Houston · Bauer College of Business</p>
+        <h2>Education across business and technology</h2>
+        <div class="degree"><strong>M.S. Management of Information Systems</strong><span>Dean’s Award recipient · 2026</span></div>
+        <div class="degree"><strong>B.B.A. Marketing</strong><span>Cum Laude · 2025</span></div>
+        <div class="quant"><b>39</b><span>semester credit hours in mathematics, statistics, and analytics coursework</span></div>
+      </aside>
+    </div></section>
+    <section id="projects" class="content-section" aria-labelledby="projects-title"><div class="wrap">
+      <div class="section-head"><div><h2 class="section-title" id="projects-title">Project portfolio</h2><p class="section-note">Browse academic and professional projects by discipline.</p></div></div>
+      <div class="controls">
+        <div class="filters" role="group" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="tech" aria-pressed="false">Technology & analytics</button><button class="filter" data-filter="strategy" aria-pressed="false">Entrepreneurship & strategy</button><button class="filter" data-filter="research" aria-pressed="false">Law, policy & research</button></div>
+        <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6"></circle><path d="m15 15 5 5"></path></svg><input id="search" type="search" aria-label="Search projects" placeholder="Search projects"></label>
+      </div>
+      <p class="result-count" id="result-count" role="status">22 projects</p>
+      <div class="grid" id="project-grid">
+      <article class="project" id="sustainable-supply-chain-mapping-platform" data-category="tech" data-featured="true">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2025–2026</time></div>
+        <h3>Sustainable Supply Chain Mapping Platform</h3>
+        <p class="course">Systems Analysis &amp; Design</p>
+        <p class="project-summary">Designed a full-stack supplier mapping and sustainability verification platform using the systems development life cycle. The academic project evolved into Transparent Chains LLC.</p>
+        <ul class="tags" aria-label="Project competencies"><li>SDLC</li><li>Node.js</li><li>Express.js</li><li>JavaScript</li><li>SQLite</li><li>Supplier verification</li></ul>
+        <a class="project-link" href="https://www.transparentchains.com" target="_blank" rel="noopener noreferrer">Visit the company platform <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project" id="pixar-financial-performance-analytics" data-category="tech" data-featured="true">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>Pixar Financial Performance Analytics</h3>
+        <p class="course">Cloud Data Visualization</p>
+        <p class="project-summary">Examined financial performance, audience insights, and creative legacy across 28 films representing approximately $17.04 billion in worldwide box office revenue; developed three interactive analytical dashboards and a data dictionary.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Financial analysis</li><li>Data modeling</li></ul>
+      </article>
+      <article class="project" id="shell-workforce-analytics" data-category="tech" data-featured="true">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>Shell Workforce Analytics</h3>
+        <p class="course">Cloud Data Visualization</p>
+        <p class="project-summary">Analyzed a dataset of 3,000 employee records to explore workforce performance, retention, evaluation measures, and regional profitability.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Power BI</li><li>DAX</li><li>Workforce analytics</li><li>Data visualization</li></ul>
+      </article>
+      <article class="project" id="healthcare-patient-registration-transaction-processing-portal" data-category="tech" data-featured="true">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>Healthcare Patient Registration &amp; Transaction Processing Portal</h3>
+        <p class="course">Transaction Processing Systems</p>
+        <p class="project-summary">Developed a healthcare registration portal incorporating dynamic client-side validation, session management, credential requirements, API-driven content, and persistent data storage.</p>
+        <ul class="tags" aria-label="Project competencies"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Fetch API</li><li>Transaction processing</li></ul>
+      </article>
+      <article class="project" id="synthetic-blood-public-perception-moral-implications" data-category="tech" data-featured="true">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2022</time></div>
+        <h3>Synthetic Blood: Public Perception &amp; Moral Implications</h3>
+        <p class="course">Business Analytics</p>
+        <p class="project-summary">Led an analytics project examining public perception and ethical questions surrounding healthcare innovation, using a Pew Research Center dataset of 4,726 respondents.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Descriptive analytics</li><li>Predictive analytics</li><li>Research</li><li>Data visualization</li></ul>
+      </article>
+      <article class="project" id="relational-database-architecture-sql-analytics" data-category="tech">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2025</time></div>
+        <h3>Relational Database Architecture &amp; SQL Analytics</h3>
+        <p class="course">Database Management Systems</p>
+        <p class="project-summary">Designed normalized relational databases, implemented data definition and integrity constraints, and developed analytical queries to support business decisions.</p>
+        <ul class="tags" aria-label="Project competencies"><li>SQL</li><li>Relational modeling</li><li>DDL</li><li>Data integrity</li></ul>
+      </article>
+      <article class="project" id="applied-business-intelligence-data-modeling" data-category="tech">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>Applied Business Intelligence &amp; Data Modeling</h3>
+        <p class="course">Cloud Data Visualization</p>
+        <p class="project-summary">Developed interactive business intelligence dashboards using relational models, data transformations, KPI reporting, and time-intelligence measures.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Business intelligence</li></ul>
+      </article>
+      <article class="project" id="netflix-audience-streaming-analytics" data-category="tech">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>Netflix Audience &amp; Streaming Analytics</h3>
+        <p class="course">Cloud Data Visualization</p>
+        <p class="project-summary">Integrated content, audience, and genre data to examine streaming activity, audience ratings, and the distribution of domestic and international content.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Audience analytics</li></ul>
+      </article>
+      <article class="project" id="customer-revenue-analytics" data-category="tech">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>Customer &amp; Revenue Analytics</h3>
+        <p class="course">Cloud Data Visualization</p>
+        <p class="project-summary">Examined customer revenue contribution, purchasing behavior, demographic characteristics, and high-performing customer segments.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Power BI</li><li>DAX</li><li>Customer analytics</li><li>Revenue reporting</li></ul>
+      </article>
+      <article class="project" id="adventureworks-sales-returns-time-intelligence" data-category="tech">
+        <div class="project-meta"><span class="category-mark tech"></span><span>Technology &amp; analytics</span><time>2026</time></div>
+        <h3>AdventureWorks Sales, Returns &amp; Time-Intelligence</h3>
+        <p class="course">Cloud Data Visualization</p>
+        <p class="project-summary">Developed multidimensional reporting on revenue, profit, product returns, performance trends, and scenario-based targets.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Power BI</li><li>DAX</li><li>Time intelligence</li><li>Sales analytics</li></ul>
+      </article>
+      <article class="project" id="freshai-ai-powered-food-waste-reduction" data-category="strategy" data-featured="true">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2025</time></div>
+        <h3>FRESHAI — AI-Powered Food Waste Reduction</h3>
+        <p class="course">Entrepreneurship &amp; AI</p>
+        <p class="project-summary">Developed a venture concept for AI-assisted pantry inventory tracking, spoilage prediction, and meal planning, supported by market research and subscription commercialization planning.</p>
+        <ul class="tags" aria-label="Project competencies"><li>YOLO</li><li>OCR</li><li>Computer vision</li><li>Market research</li><li>Product strategy</li></ul>
+      </article>
+      <article class="project" id="recycleai-intelligent-waste-sorting" data-category="strategy" data-featured="true">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2025</time></div>
+        <h3>RECYCLEAI — Intelligent Waste Sorting</h3>
+        <p class="course">Entrepreneurship &amp; AI</p>
+        <p class="project-summary">Proposed an automated waste sorting smart-bin concept incorporating computer vision, multispectral imaging, gamification, and responsible AI practices.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Neural networks</li><li>Raspberry Pi</li><li>TensorFlow Lite</li><li>Responsible AI</li><li>Product strategy</li></ul>
+      </article>
+      <article class="project" id="urban-community-farm-franchise" data-category="strategy" data-featured="true">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2026</time></div>
+        <h3>Urban Community Farm Franchise</h3>
+        <p class="course">Technology Entrepreneurship</p>
+        <p class="project-summary">Developed a sustainable urban agriculture franchise concept, including a business plan, Lean Canvas, financial modeling, customer discovery, and MVP experimentation.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Financial modeling</li><li>Lean Canvas</li><li>MVP</li><li>Franchise strategy</li></ul>
+      </article>
+      <article class="project" id="leadership-transformation-business-case" data-category="strategy">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2026</time></div>
+        <h3>Leadership Transformation Business Case</h3>
+        <p class="course">Management of High Tech Organizations</p>
+        <p class="project-summary">Designed an organizational recovery strategy for an AI startup, incorporating transformational leadership, psychological safety, employee engagement, and change management.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Change management</li><li>Organizational behavior</li><li>Leadership</li><li>Research</li></ul>
+      </article>
+      <article class="project" id="south-korea-market-entry-investor-pitch" data-category="strategy">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2025</time></div>
+        <h3>South Korea Market Entry &amp; Investor Pitch</h3>
+        <p class="course">Global Environment of Business</p>
+        <p class="project-summary">Conducted 25 pages of research on South Korea&#39;s economic, political, legal, and cultural environments and collaborated on a mock international venture and investor presentation.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Market entry</li><li>International business</li><li>Research</li><li>Investor communication</li></ul>
+      </article>
+      <article class="project" id="consumer-data-collection-ethics-case-competition" data-category="strategy">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2024</time></div>
+        <h3>Consumer Data Collection Ethics Case Competition</h3>
+        <p class="course">Connecting Bauer to Business</p>
+        <p class="project-summary">Collaborated in a seven-person team to evaluate ethical, regulatory, commercial, and marketing implications of social media data collection.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Data ethics</li><li>Consumer privacy</li><li>Marketing research</li><li>Team collaboration</li></ul>
+      </article>
+      <article class="project" id="beverage-safety-product-prototype" data-category="strategy">
+        <div class="project-meta"><span class="category-mark strategy"></span><span>Entrepreneurship &amp; strategy</span><time>2023</time></div>
+        <h3>Beverage Safety Product Prototype</h3>
+        <p class="course">Public Speaking for Business</p>
+        <p class="project-summary">Developed a flexible beverage-cover prototype intended to prevent drink tampering and presented it through a 30-minute product sales pitch.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Product prototyping</li><li>Public speaking</li><li>Product positioning</li></ul>
+      </article>
+      <article class="project" id="park-inequality-in-houston-a-history-of-who-gets-green-space" data-category="research">
+        <div class="project-meta"><span class="category-mark research"></span><span>Law, policy &amp; research</span><time>2025</time></div>
+        <h3>Park Inequality in Houston: A History of Who Gets Green Space</h3>
+        <p class="course">Environmental History of Houston</p>
+        <p class="project-summary">Researched relationships among discriminatory housing policies, urban planning, environmental justice, infrastructure investment, and public green-space access.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Historical research</li><li>Public policy</li><li>Environmental justice</li></ul>
+      </article>
+      <article class="project" id="archival-primary-source-analysis-the-spoonbill-october-1962" data-category="research">
+        <div class="project-meta"><span class="category-mark research"></span><span>Law, policy &amp; research</span><time>2025</time></div>
+        <h3>Archival Primary Source Analysis: The Spoonbill, October 1962</h3>
+        <p class="course">Environmental History of Houston</p>
+        <p class="project-summary">Analyzed archival conservation records to investigate citizen science, ecological preservation, urbanization, and social inequalities along the Texas Gulf Coast.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Archival research</li><li>Primary-source analysis</li><li>Environmental history</li></ul>
+      </article>
+      <article class="project" id="origins-of-lacrosse" data-category="research">
+        <div class="project-meta"><span class="category-mark research"></span><span>Law, policy &amp; research</span><time>2024</time></div>
+        <h3>Origins of Lacrosse</h3>
+        <p class="course">The U.S. to 1877</p>
+        <p class="project-summary">Produced an eight-page research paper and three educational podcast episodes examining Indigenous heritage, colonial influences, and the modernization of lacrosse.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Historical research</li><li>Audio production</li><li>Storytelling</li></ul>
+      </article>
+      <article class="project" id="women-at-work-before-wwi" data-category="research">
+        <div class="project-meta"><span class="category-mark research"></span><span>Law, policy &amp; research</span><time>2024</time></div>
+        <h3>Women at Work Before WWI</h3>
+        <p class="course">The U.S. since 1877</p>
+        <p class="project-summary">Produced a six-page research paper and 30-minute educational video examining women&#39;s employment history, industrialization, war, and labor reform.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Historical research</li><li>Video production</li><li>Primary-source analysis</li></ul>
+      </article>
+      <article class="project" id="intellectual-property-law-a-comprehensive-analysis" data-category="research">
+        <div class="project-meta"><span class="category-mark research"></span><span>Law, policy &amp; research</span><time>2021</time></div>
+        <h3>Intellectual Property Law: A Comprehensive Analysis</h3>
+        <p class="course">Business Law</p>
+        <p class="project-summary">Authored a ten-page research paper and educational video examining copyrights, trademarks, patents, trade secrets, legal precedents, and intellectual property enforcement.</p>
+        <ul class="tags" aria-label="Project competencies"><li>Legal research</li><li>Technical writing</li><li>Intellectual property</li></ul>
+      </article>
+      </div>
+      <p id="empty" class="empty" hidden>No projects match your search. Try another keyword or category.</p>
+    </div></section>
+    <section id="experience" class="content-section" aria-labelledby="experience-title"><div class="wrap">
+      <div class="section-head"><h2 id="experience-title" class="section-title">Professional experience</h2></div>
+      <div class="experience-list">
+        <article class="entry"><div><h3>Transparent Chains LLC</h3><p class="role">Founder · Product, Technology & Operations</p><p>Founded and independently developed a supply-chain transparency platform while establishing business infrastructure, technology integrations, and early-stage customer development.</p></div><time>Aug 2026 – Present</time></article>
+        <article class="entry"><div><h3>Memory Lane Virtual Reality Tours</h3><p class="role">Vice President · Operations & Technology</p><p>Co-launched and managed operations across four U.S. markets, led a team of 5–6, managed technology deployments, and supported the company’s sale finalized in November 2026.</p></div><time>May 2024 – Nov 2026</time></article>
+        <article class="entry"><div><h3>Katz Coffee</h3><p class="role">Order Processing Supervisor · Sales · IT · Public Relations</p><p>Co-founded the company’s first technology department, supervised a 12-person hybrid team processing more than 200 digital orders daily, and supported business systems and executive reporting.</p></div><time>Sep 2022 – Sep 2023</time></article>
+      </div>
+    </div></section>
+    <section id="education" class="content-section" aria-labelledby="education-title"><div class="wrap">
+       <div class="section-head"><h2 id="education-title" class="section-title">Education & professional development</h2></div>
+       <div class="education-grid">
+         <article class="education-card"><h3>University of Houston</h3><p class="institution">C. T. Bauer College of Business</p><p>Master of Science in Management of Information Systems · December 2026</p><p>Bachelor of Business Administration in Marketing · December 2025</p><p>Dean’s Award · Cum Laude</p></article>
+         <article class="education-card"><h3>American University</h3><p class="institution">Kogod School of Business</p><p>Undergraduate studies in Marketing & Mathematics · 2021–2024</p><p>Quantitative education includes applied calculus, linear algebra, probability, business statistics, and data analytics.</p></article>
+         <article class="education-card"><h3>Hewlett Packard Enterprise Data Science Institute</h3><p class="institution">University of Houston · 2026</p><ul><li>Introduction to Cluster Computing</li><li>Scientific Programming with Python</li><li>Principles of Data Management</li></ul></article>
+         <article class="education-card"><h3>Professional certifications</h3><ul><li>Google Project Management Professional Certificate</li><li>Intuit QuickBooks Certification</li><li>Hootsuite Social Media Marketing</li><li>Hootsuite Academy</li></ul></article>
+       </div>
+    </div></section>
+  </main>
+  <footer class="footer" id="contact"><div class="wrap footer-grid"><div><h2>Connect with Kate</h2><p>Explore my professional profile and entrepreneurial work.</p></div><div class="footer-links"><a class="button" href="https://www.linkedin.com/in/kate-simmons13e" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button" href="https://www.transparentchains.com" target="_blank" rel="noopener noreferrer">Transparent Chains ↗</a></div></div></footer>
+  <script>
+    // Search and filter existing semantic project entries. Add new project cards above;
+    // the directory automatically includes them in search and filtering.
+    const projects = Array.from(document.querySelectorAll('.project'));
+    const buttons = Array.from(document.querySelectorAll('.filter'));
+    const search = document.getElementById('search');
+    const result = document.getElementById('result-count');
+    const empty = document.getElementById('empty');
+    let selected = 'all';
+    function applyFilters() {
+      const query = search.value.trim().toLowerCase();
+      const terms = query.split(/\s+/).filter(Boolean);
+      let count = 0;
+      projects.forEach(project => {
+        const match = (selected === 'all' || project.dataset.category === selected)
+          && terms.every(term => project.textContent.toLowerCase().includes(term));
+        project.hidden = !match;
+        if (match) count++;
+      });
+      result.textContent = count + (count === 1 ? ' project' : ' projects');
+      empty.hidden = count !== 0;
+    }
+    buttons.forEach(button => button.addEventListener('click', () => {
+      selected = button.dataset.filter;
+      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      applyFilters();
+    }));
+    search.addEventListener('input', applyFilters);
+  </script>
+</body>
+</html>
