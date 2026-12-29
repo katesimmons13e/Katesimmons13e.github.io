@@ -30,7 +30,7 @@
     const top=xs.filter(x=>profit(x)!==null).sort((a,b)=>profit(b)-profit(a)).slice(0,10).map(x=>[x.title,profit(x)]);
     const domesticPct=a.r?a.d/a.r:0,internationalPct=a.r?a.i/a.r:0;
     return kpis([['Films',String(a.n)],['Worldwide revenue',money(a.r)],['Reported budget',money(a.b),a.known+' known budgets'],['Estimated theatrical profit',money(a.p)],['Estimated ROI',pct(a.roi)]])+
-    '<div class="dash-grid">'+card('Budget & worldwide box office by release year',yearChart(xs))+card('Top films by estimated theatrical profit',bars(top,money))+
+    '<div class="dash-grid">'+card('Budget & worldwide box office by release year',yearChart(xs),true)+card('Top films by estimated theatrical profit',bars(top,money))+
     card('Worldwide revenue distribution','<div class="stacked" role="img" aria-label="Domestic '+pct(domesticPct)+', international '+pct(internationalPct)+'"><span style="width:'+100*domesticPct+'%"></span><span style="width:'+100*internationalPct+'%"></span></div><div class="split-labels"><div><strong>'+money(a.d)+'</strong>US &amp; Canada · '+pct(domesticPct)+'</div><div><strong>'+money(a.i)+'</strong>International · '+pct(internationalPct)+'</div></div>')+
     card('Budget, profit & ROI by film',table(['Film','Budget','Revenue','Est. profit','ROI'],[...xs].sort((a,b)=>b.revenue-a.revenue).map(x=>[x.title,money(x.budget),money(x.revenue),money(profit(x)),pct(x.budget?profit(x)/x.budget:null)])),true)+'</div><p class="small-note">Theatrical profit is not accounting profit; films with missing budgets are excluded from profit and ROI calculations. All amounts reflect the original submitted dataset.</p>';
   }
