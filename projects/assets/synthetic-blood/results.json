@@ -1,0 +1,463 @@
+{
+  "survey_n": 4726,
+  "answered_n": 4661,
+  "missing_outcome_n": 65,
+  "model_n": 4501,
+  "excluded_from_answered": 160,
+  "train_n": 3375,
+  "test_n": 1126,
+  "answered_want": 35.71361735434195,
+  "overall": {
+    "awareness": [
+      {
+        "label": "Never heard of it",
+        "pct": 76.86079628313719
+      },
+      {
+        "label": "A little",
+        "pct": 18.722490487637135
+      },
+      {
+        "label": "A lot",
+        "pct": 3.3419448250203994
+      },
+      {
+        "label": "No answer",
+        "pct": 1.0747684042052756
+      }
+    ],
+    "personal": [
+      {
+        "label": "Definitely want",
+        "pct": 10.752292242852889
+      },
+      {
+        "label": "Probably want",
+        "pct": 24.24419698898824
+      },
+      {
+        "label": "Probably not",
+        "pct": 34.77635295729469
+      },
+      {
+        "label": "Definitely not",
+        "pct": 28.21916149006129
+      },
+      {
+        "label": "No answer",
+        "pct": 2.0079963208028833
+      }
+    ],
+    "perceived": [
+      {
+        "label": "Most would want",
+        "pct": 43.63336103777866
+      },
+      {
+        "label": "Most would not",
+        "pct": 52.9766277104509
+      },
+      {
+        "label": "No answer",
+        "pct": 3.390011251770429
+      }
+    ],
+    "moral": [
+      {
+        "label": "Acceptable",
+        "pct": 22.10798518061734
+      },
+      {
+        "label": "Unacceptable",
+        "pct": 34.61447975051563
+      },
+      {
+        "label": "Unsure",
+        "pct": 41.33087845879832
+      },
+      {
+        "label": "No answer",
+        "pct": 1.9466566100687186
+      }
+    ],
+    "natural": [
+      {
+        "label": "Similar to other enhancements",
+        "pct": 48.37897455652697
+      },
+      {
+        "label": "Crosses an ethical boundary",
+        "pct": 48.68799214818199
+      },
+      {
+        "label": "No answer",
+        "pct": 2.933033295291037
+      }
+    ],
+    "change": [
+      {
+        "label": "A great deal",
+        "pct": 37.97101773087005
+      },
+      {
+        "label": "Some",
+        "pct": 38.3582144885093
+      },
+      {
+        "label": "Not too much",
+        "pct": 13.501216116026749
+      },
+      {
+        "label": "Not at all",
+        "pct": 7.563197815963752
+      },
+      {
+        "label": "No answer",
+        "pct": 2.6063538486301483
+      }
+    ]
+  },
+  "risks": [
+    {
+      "label": "Use before health effects are understood",
+      "likely": 73.30168137157158,
+      "unlikely": 24.131465380696163,
+      "no_answer": 2.5668532477322614
+    },
+    {
+      "label": "Increased inequality",
+      "likely": 69.95962013940425,
+      "unlikely": 27.037644873472697,
+      "no_answer": 3.002734987123044
+    },
+    {
+      "label": "Users feel superior",
+      "likely": 63.26479861112355,
+      "unlikely": 33.782742968864916,
+      "no_answer": 2.952458420011533
+    },
+    {
+      "label": "Increased self-confidence",
+      "likely": 61.40147594863227,
+      "unlikely": 35.07538599856322,
+      "no_answer": 3.523138052804517
+    },
+    {
+      "label": "Improved work productivity",
+      "likely": 45.57214660639063,
+      "unlikely": 50.79497110545518,
+      "no_answer": 3.6328822881541827
+    },
+    {
+      "label": "Innovation and problem-solving",
+      "likely": 39.31950003365269,
+      "unlikely": 57.79803294625897,
+      "no_answer": 2.882467020088348
+    }
+  ],
+  "segments": {
+    "Religious commitment": [
+      {
+        "label": "Low",
+        "n": 1017,
+        "want": 43.05183495591186,
+        "reject": 56.94816504408816
+      },
+      {
+        "label": "Medium",
+        "n": 2341,
+        "want": 34.76640339058689,
+        "reject": 65.23359660941311
+      },
+      {
+        "label": "High",
+        "n": 1176,
+        "want": 26.781431761981043,
+        "reject": 73.21856823801896
+      }
+    ],
+    "Moral judgment": [
+      {
+        "label": "Acceptable",
+        "n": 1132,
+        "want": 74.3734764742405,
+        "reject": 25.626523525759513
+      },
+      {
+        "label": "Unsure",
+        "n": 1872,
+        "want": 36.956212828549106,
+        "reject": 63.043787171450894
+      },
+      {
+        "label": "Unacceptable",
+        "n": 1628,
+        "want": 9.802567984955415,
+        "reject": 90.19743201504455
+      }
+    ],
+    "Age": [
+      {
+        "label": "18–29",
+        "n": 604,
+        "want": 42.585376241572625,
+        "reject": 57.41462375842737
+      },
+      {
+        "label": "30–49",
+        "n": 1308,
+        "want": 34.82243292248018,
+        "reject": 65.17756707751984
+      },
+      {
+        "label": "50–64",
+        "n": 1471,
+        "want": 33.4193447249631,
+        "reject": 66.58065527503692
+      },
+      {
+        "label": "65+",
+        "n": 1274,
+        "want": 32.71481377639782,
+        "reject": 67.2851862236022
+      }
+    ],
+    "Sex (survey categories)": [
+      {
+        "label": "Male",
+        "n": 2289,
+        "want": 43.335637395632425,
+        "reject": 56.664362604367575
+      },
+      {
+        "label": "Female",
+        "n": 2372,
+        "want": 28.693873953360722,
+        "reject": 71.30612604663928
+      }
+    ],
+    "Education": [
+      {
+        "label": "College graduate or higher",
+        "n": 2323,
+        "want": 34.21233066954029,
+        "reject": 65.7876693304597
+      },
+      {
+        "label": "Some college",
+        "n": 1497,
+        "want": 37.802300684962916,
+        "reject": 62.19769931503709
+      },
+      {
+        "label": "High school or less",
+        "n": 841,
+        "want": 35.11513743470312,
+        "reject": 64.88486256529687
+      }
+    ],
+    "Household income": [
+      {
+        "label": "Under $30k",
+        "n": 1126,
+        "want": 37.37511182820047,
+        "reject": 62.62488817179953
+      },
+      {
+        "label": "$30k–<$75k",
+        "n": 1634,
+        "want": 33.29276603936089,
+        "reject": 66.7072339606391
+      },
+      {
+        "label": "$75k+",
+        "n": 1819,
+        "want": 36.36819621562383,
+        "reject": 63.63180378437616
+      }
+    ],
+    "Prior awareness": [
+      {
+        "label": "None",
+        "n": 3559,
+        "want": 32.22568456600885,
+        "reject": 67.77431543399115
+      },
+      {
+        "label": "A little",
+        "n": 969,
+        "want": 43.65725882945777,
+        "reject": 56.34274117054223
+      },
+      {
+        "label": "A lot",
+        "n": 122,
+        "want": 71.17661565127277,
+        "reject": 28.823384348727217
+      }
+    ]
+  },
+  "model1": [
+    {
+      "term": "Intercept",
+      "or": 1.1540560469717702,
+      "low": 0.8596633967217225,
+      "high": 1.5492637753695522,
+      "p": 0.34028318964282955
+    },
+    {
+      "term": "Religious commitment: Medium vs Low",
+      "or": 0.7956891639243159,
+      "low": 0.6254136705136847,
+      "high": 1.0123239632203138,
+      "p": 0.06284311992735485
+    },
+    {
+      "term": "Religious commitment: High vs Low",
+      "or": 0.5705412394880841,
+      "low": 0.42472731528489355,
+      "high": 0.7664148130860213,
+      "p": 0.00019399871931886746
+    },
+    {
+      "term": "Age: 30–49 vs 18–29",
+      "or": 0.7253535582275963,
+      "low": 0.5438854382947004,
+      "high": 0.9673687644278334,
+      "p": 0.02882730989063134
+    },
+    {
+      "term": "Age: 50–64 vs 18–29",
+      "or": 0.6680797627159999,
+      "low": 0.49655596419925624,
+      "high": 0.898852499074132,
+      "p": 0.007712292393337176
+    },
+    {
+      "term": "Age: 65+ vs 18–29",
+      "or": 0.7278945470066296,
+      "low": 0.5353269301646015,
+      "high": 0.9897325198997089,
+      "p": 0.042782161779441066
+    },
+    {
+      "term": "Sex (survey categories): Female vs Male",
+      "or": 0.5387577242170195,
+      "low": 0.442151596441004,
+      "high": 0.6564714178120836,
+      "p": 8.547913609030088e-10
+    },
+    {
+      "term": "Education: Some college vs College graduate or higher",
+      "or": 1.1332411351784906,
+      "low": 0.9150799646579933,
+      "high": 1.4034133846877639,
+      "p": 0.25157045770512343
+    },
+    {
+      "term": "Education: High school or less vs College graduate or higher",
+      "or": 1.0556371493734193,
+      "low": 0.8279543071495985,
+      "high": 1.3459315103676242,
+      "p": 0.6622376983003304
+    }
+  ],
+  "model2": [
+    {
+      "term": "Intercept",
+      "or": 2.7039177332908086,
+      "low": 1.8834227122912905,
+      "high": 3.8818535322376193,
+      "p": 6.98831652424199e-08
+    },
+    {
+      "term": "Religious commitment: Medium vs Low",
+      "or": 1.4305068592084182,
+      "low": 1.0682949456097977,
+      "high": 1.9155289301441445,
+      "p": 0.016239161271156037
+    },
+    {
+      "term": "Religious commitment: High vs Low",
+      "or": 1.0146605474501222,
+      "low": 0.7240771789972424,
+      "high": 1.4218595150002689,
+      "p": 0.9326240015490895
+    },
+    {
+      "term": "Age: 30–49 vs 18–29",
+      "or": 0.7194091478158667,
+      "low": 0.5171351635462386,
+      "high": 1.0008012574741034,
+      "p": 0.050554190511194155
+    },
+    {
+      "term": "Age: 50–64 vs 18–29",
+      "or": 0.6817948049450627,
+      "low": 0.48579452917376154,
+      "high": 0.9568740035847713,
+      "p": 0.02676547103154147
+    },
+    {
+      "term": "Age: 65+ vs 18–29",
+      "or": 0.708673829278931,
+      "low": 0.4999672058325242,
+      "high": 1.0045030762939549,
+      "p": 0.053020165639250834
+    },
+    {
+      "term": "Sex (survey categories): Female vs Male",
+      "or": 0.6928048701650907,
+      "low": 0.550681728524113,
+      "high": 0.8716079783704884,
+      "p": 0.0017296847874120548
+    },
+    {
+      "term": "Education: Some college vs College graduate or higher",
+      "or": 1.701837687043425,
+      "low": 1.329002437851743,
+      "high": 2.1792672688568886,
+      "p": 2.5038947485815693e-05
+    },
+    {
+      "term": "Education: High school or less vs College graduate or higher",
+      "or": 1.451903750123974,
+      "low": 1.1023483684560558,
+      "high": 1.9123033697383236,
+      "p": 0.007968304194751344
+    },
+    {
+      "term": "Moral judgment: Unsure vs Acceptable",
+      "or": 0.20562790361587796,
+      "low": 0.15840610993004522,
+      "high": 0.26692679192825075,
+      "p": 1.4668265030294504e-32
+    },
+    {
+      "term": "Moral judgment: Unacceptable vs Acceptable",
+      "or": 0.035065265648158796,
+      "low": 0.024392925811997975,
+      "high": 0.050406944392507605,
+      "p": 3.4776983910797756e-73
+    }
+  ],
+  "validation": {
+    "baseline": {
+      "auc": 0.5,
+      "brier": 0.22802480011640508
+    },
+    "demographic": {
+      "auc": 0.598179636824968,
+      "brier": 0.22268228879129287
+    },
+    "full": {
+      "auc": 0.7860180110720694,
+      "brier": 0.17406078382680407
+    }
+  },
+  "weights": {
+    "min": 0.0891622,
+    "max": 5.8161021,
+    "sum": 4725.998485
+  }
+}
