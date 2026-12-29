@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#23374d">
-<meta name="description" content="Kate Simmons — sustainable supply chain mapping platform: a graduate information systems case study from feasibility and requirements to a deployed prototype.">
+<meta name="description" content="Kate Simmons: sustainable supply chain mapping platform, a graduate information systems case study from feasibility and requirements to a deployed prototype.">
 <title>Sustainable Supply Chain Mapping Platform | Kate Simmons</title>
 <style>
 :root{--ink:#172839;--navy:#23374d;--deep:#14283d;--muted:#526173;--paper:#f7f8fa;--line:#dce2e8;--white:#fff;--accent:#426a5c}
@@ -20,25 +20,25 @@
 <section class="hero"><div class="wrap">
 <p class="eyebrow">Information systems · Software development</p>
 <h1>Sustainable Supply Chain Mapping Platform</h1>
-<p class="lede">A graduate systems-design project turned working web application, connecting sustainability-minded brands and consumers through interactive supply chain maps.</p>
+<p class="lede">A graduate systems design project turned working web application, connecting sustainability minded brands and consumers through interactive supply chain maps.</p>
 <div class="meta"><span><strong>Course:</strong> MIS 7376 · Systems Analysis &amp; Design</span><span><strong>Institution:</strong> University of Houston</span><span><strong>Academic project:</strong> Fall 2025</span><span><strong>Role:</strong> Solo analyst &amp; developer</span></div>
 <div class="actions"><a class="button primary" href="#prototype">View original prototype</a><a class="button secondary" href="https://www.transparentchains.com" target="_blank" rel="noopener noreferrer">Visit Transparent Chains ↗</a></div>
 </div></section>
 <div class="wrap content">
 <section class="section summary" aria-labelledby="overview-heading">
-<div class="panel"><h2 id="overview-heading">The business problem</h2><p>Brands often communicate ethical sourcing through static story pages and fragmented third-party evidence. Consumers have limited ways to discover and compare the locations, partners and practices behind products.</p><p>I designed a centralized, map-based platform where brands can document supply-chain locations, present sustainability evidence and manage their profiles, while visitors can explore public-facing supply chains.</p></div>
+<div class="panel"><h2 id="overview-heading">The business problem</h2><p>Brands often communicate ethical sourcing through static story pages and fragmented third party evidence. Consumers have limited ways to discover and compare the locations, partners and practices behind products.</p><p>I designed a centralized, map based platform where brands can document supply chain locations, present sustainability evidence and manage their profiles, while visitors can explore public facing supply chains.</p></div>
 <div class="metrics" aria-label="Academic design scope">
 <div class="metric"><b>14</b><span>Week project timeline</span></div>
-<div class="metric"><b>10</b><span>Preliminary functional and non-functional requirements</span></div>
-<div class="metric"><b>12</b><span>Modeled event-response scenarios</span></div>
+<div class="metric"><b>10</b><span>Preliminary functional and nonfunctional requirements</span></div>
+<div class="metric"><b>12</b><span>Modeled event response scenarios</span></div>
 <div class="metric"><b>13</b><span>Entities in initial relational design</span></div>
 </div></section>
 <section class="section" id="prototype" aria-labelledby="prototype-heading">
 <h2 id="prototype-heading">Working prototype</h2>
-<figure class="figure"><a href="assets/sustainable-chains-map.png" target="_blank" rel="noopener"><img src="assets/sustainable-chains-map.png" width="2048" height="622" alt="Screenshot from the academic prototype showing an interactive world map with green supply-chain location markers across North America, South America and Europe."></a><figcaption><strong>Original project screenshot:</strong> interactive Leaflet map from the final 2025 presentation. The prototype used seeded demonstration data; the markers do not represent independently validated commercial suppliers.</figcaption></figure>
+<figure class="figure"><a href="assets/sustainable-chains-map.png" target="_blank" rel="noopener"><img src="assets/sustainable-chains-map.png" width="2048" height="622" alt="Screenshot from the academic prototype showing an interactive world map with green supply chain location markers across North America, South America and Europe."></a><figcaption><strong>Original project screenshot:</strong> interactive Leaflet map from the final 2025 presentation. The prototype used seeded demonstration data; the markers do not represent independently validated commercial suppliers.</figcaption></figure>
 <div class="grid3" style="margin-top:16px">
 <div class="step"><h3>Public discovery</h3><p>Interactive location map and brand profiles with publicly visible, approved locations.</p></div>
-<div class="step"><h3>Brand &amp; admin portals</h3><p>Account management and create, read, update and delete (CRUD) operations for supply-chain points.</p></div>
+<div class="step"><h3>Brand &amp; admin portals</h3><p>Account management and create, read, update and delete (CRUD) operations for supply chain points.</p></div>
 <div class="step"><h3>Subscription integration</h3><p>Stripe integration for subscription billing; deployed application on Render.</p></div>
 </div>
 <ul class="tags" aria-label="Implemented technology"><li>Node.js</li><li>Express.js</li><li>JavaScript</li><li>SQLite / better-sqlite3</li><li>Leaflet</li><li>OpenStreetMap</li><li>Stripe API</li><li>Render</li></ul>
@@ -47,28 +47,28 @@
 <h2 id="process-heading">Systems development life cycle</h2>
 <div class="grid2">
 <div class="panel"><h3>Planning &amp; feasibility</h3><p>Prepared a system request, technical/economic/organizational feasibility assessment, staffing plan and risk matrix. Evaluated integration complexity, scope creep and contingency plans for a constrained semester deadline.</p></div>
-<div class="panel"><h3>Requirements analysis</h3><p>Classified the solution as business process improvement (BPI). Defined seven functional and three non-functional requirements, covering map-based discovery, account access, location management, responsiveness, performance and data security.</p></div>
-<div class="panel"><h3>System design</h3><p>Created event-response mappings, use cases, entity-relationship models, a physical data flow diagram and program structures. Selected a phase-based Waterfall methodology for the fixed academic schedule and solo development context.</p></div>
+<div class="panel"><h3>Requirements analysis</h3><p>Classified the solution as business process improvement (BPI). Defined seven functional and three nonfunctional requirements, covering map based discovery, account access, location management, responsiveness, performance and data security.</p></div>
+<div class="panel"><h3>System design</h3><p>Created event response mappings, use cases, entity relationship models, a physical data flow diagram and program structures. Selected a phase based Waterfall methodology for the fixed academic schedule and solo development context.</p></div>
 <div class="panel"><h3>Implementation &amp; troubleshooting</h3><p>Adapted the initial proposed architecture to an Express/SQLite implementation. Resolved native database package build incompatibilities, revised deployment configuration and moved hosting to Render. Used ChatGPT/Codex as development assistance for scaffolding, debugging and iteration.</p></div>
 </div></section>
 <section class="section" aria-labelledby="data-heading">
 <h2 id="data-heading">Relational data architecture</h2>
 <div class="erd-layout">
-<div><p>The academic model separated brand profiles, subscription plans, users and supply-chain nodes, with supporting entities for sustainability practices, evidence, media and certification records.</p><ul><li>Defined primary and foreign keys and one-to-many relationships.</li><li>Modeled many-to-many associations through junction tables for product types, sustainability practices and certifications.</li><li>Represented nested product categories through a self-referencing relationship.</li></ul><p class="caption" style="margin-top:18px">This early design demonstrates relational modeling concepts; it is not a representation of the current production database.</p></div>
-<figure class="figure"><a href="assets/sustainable-chains-erd.png" target="_blank" rel="noopener"><img src="assets/sustainable-chains-erd.png" width="1195" height="1203" loading="lazy" alt="Original academic entity-relationship diagram with 13 entities and primary key, foreign key and cardinality annotations."></a><figcaption><strong>Original academic design excerpt</strong> · select the diagram to view at full size.</figcaption></figure>
+<div><p>The academic model separated brand profiles, subscription plans, users and supply chain nodes, with supporting entities for sustainability practices, evidence, media and certification records.</p><ul><li>Defined primary and foreign keys and one to many relationships.</li><li>Modeled many to many associations through junction tables for product types, sustainability practices and certifications.</li><li>Represented nested product categories through a self referencing relationship.</li></ul><p class="caption" style="margin-top:18px">This early design demonstrates relational modeling concepts; it is not a representation of the current production database.</p></div>
+<figure class="figure"><a href="assets/sustainable-chains-erd.png" target="_blank" rel="noopener"><img src="assets/sustainable-chains-erd.png" width="1195" height="1203" loading="lazy" alt="Original academic entity relationship diagram with 13 entities and primary key, foreign key and cardinality annotations."></a><figcaption><strong>Original academic design excerpt</strong> · select the diagram to view at full size.</figcaption></figure>
 </div></section>
 <section class="section" aria-labelledby="workflow-heading">
-<h2 id="workflow-heading">Selected use-case designs</h2>
+<h2 id="workflow-heading">Selected use case designs</h2>
 <ul class="workflows">
 <li><b>Brand registration</b><span>Application <span class="flow-arrow">→</span> field validation <span class="flow-arrow">→</span> pending approval <span class="flow-arrow">→</span> administrator notification</span></li>
 <li><b>Brand onboarding</b><span>Approved account <span class="flow-arrow">→</span> profile setup <span class="flow-arrow">→</span> subscription selection <span class="flow-arrow">→</span> public profile</span></li>
-<li><b>Add supply-chain point</b><span>Location and evidence submission <span class="flow-arrow">→</span> data validation <span class="flow-arrow">→</span> administrative review <span class="flow-arrow">→</span> public map</span></li>
-</ul><p class="caption" style="margin-top:12px">Condensed from the detailed academic use-case documentation; workflows describe the intended system behavior.</p>
+<li><b>Add supply chain point</b><span>Location and evidence submission <span class="flow-arrow">→</span> data validation <span class="flow-arrow">→</span> administrative review <span class="flow-arrow">→</span> public map</span></li>
+</ul><p class="caption" style="margin-top:12px">Condensed from the detailed academic use case documentation; workflows describe the intended system behavior.</p>
 </section>
 <section class="section outcome" aria-labelledby="outcome-heading">
-<h2 id="outcome-heading">From coursework to company</h2><p>The final academic presentation documented a deployed prototype with brand and administrator portals, supply-chain point management, an interactive map, and Stripe API integration. In 2026, I developed the concept further as Transparent Chains LLC, translating the original academic project into a commercial venture.</p><a href="https://www.transparentchains.com" target="_blank" rel="noopener noreferrer">Explore Transparent Chains ↗</a>
+<h2 id="outcome-heading">From coursework to company</h2><p>The final academic presentation documented a deployed prototype with brand and administrator portals, supply chain point management, an interactive map, and Stripe API integration. In 2026, I developed the concept further as Transparent Chains LLC, translating the original academic project into a commercial venture.</p><a href="https://www.transparentchains.com" target="_blank" rel="noopener noreferrer">Explore Transparent Chains ↗</a>
 </section>
-<section class="section" aria-labelledby="evidence-heading"><h2 id="evidence-heading">Selected project documentation</h2><p class="caption">This case study draws on the original course presentation, requirements definition, SDLC methodology assessment, feasibility and risk analyses, entity-relationship diagram, event-response list, detailed use cases, physical data flow diagrams and program structures. Original screenshots and diagram appear above; supporting documents have been summarized for public presentation.</p>
+<section class="section" aria-labelledby="evidence-heading"><h2 id="evidence-heading">Selected project documentation</h2><p class="caption">This case study draws on the original course presentation, requirements definition, SDLC methodology assessment, feasibility and risk analyses, entity relationship diagram, event response list, detailed use cases, physical data flow diagrams and program structures. Original screenshots and diagram appear above; supporting documents have been summarized for public presentation.</p>
 </section>
 </div>
 </main>

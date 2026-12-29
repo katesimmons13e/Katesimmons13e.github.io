@@ -123,14 +123,14 @@ function validateName() {
     // Only show error if user has typed something
     if (fname.length > 0) {
         document.getElementById("fnameError").textContent =
-            firstNameRegex.test(fname) ? "" : "First name: letters, apostrophes, and dashes only (1–30 characters)";
+            firstNameRegex.test(fname) ? "" : "First name: letters, apostrophes, and dashes only (1 to 30 characters)";
     } else {
         document.getElementById("fnameError").textContent = "";
     }
 
     if (lname.length > 0) {
         document.getElementById("lnameError").textContent =
-            lastNameRegex.test(lname) ? "" : "Last name: letters, apostrophes, dashes, and numbers only (1–30 characters)";
+            lastNameRegex.test(lname) ? "" : "Last name: letters, apostrophes, dashes, and numbers only (1 to 30 characters)";
     } else {
         document.getElementById("lnameError").textContent = "";
     }
@@ -186,7 +186,7 @@ function validateAddress1() {
     if (a1.length === 0) {
         err.textContent = "Address is required";
     } else if (a1.length < 2 || a1.length > 30) {
-        err.textContent = "Address must be 2–30 characters";
+        err.textContent = "Address must be 2 to 30 characters";
     } else {
         err.textContent = "";
     }
@@ -204,7 +204,7 @@ function validateAddress2() {
     }
 
     if (a2.length < 2 || a2.length > 30) {
-        err.textContent = "Address line 2 must be 2–30 characters if entered";
+        err.textContent = "Address line 2 must be 2 to 30 characters if entered";
     } else {
         err.textContent = "";
     }
@@ -217,7 +217,7 @@ function validateCity() {
     if (city.length === 0) {
         err.textContent = "City is required";
     } else if (city.length < 2 || city.length > 30) {
-        err.textContent = "City must be 2–30 characters";
+        err.textContent = "City must be 2 to 30 characters";
     } else {
         err.textContent = "";
     }
@@ -298,7 +298,7 @@ function validateUserID() {
 
     // Must start with a letter, 5-30 chars, only letters/numbers/underscore/dash, no spaces
     if (!/^[a-z][a-z0-9_-]{4,29}$/.test(uid)) {
-        err.textContent = "User ID: 5–30 characters, must start with a letter, letters/numbers/underscore/dash only, no spaces";
+        err.textContent = "User ID: 5 to 30 characters, must start with a letter, letters/numbers/underscore/dash only, no spaces";
     } else {
         err.textContent = "";
     }
@@ -320,7 +320,7 @@ function validatePassword() {
     if (p.length === 0) {
         err.textContent = "";
     } else if (!strong.test(p) || /["']/.test(p)) {
-        err.textContent = "Password must be 8–30 characters and include at least 1 uppercase, 1 lowercase, 1 number, and 1 special character (no quotes)";
+        err.textContent = "Password must be 8 to 30 characters and include at least 1 uppercase, 1 lowercase, 1 number, and 1 special character (no quotes)";
     } else if (uid.length > 0 && p.toLowerCase().includes(uid)) {
         err.textContent = "Password cannot contain your User ID";
     } else if (fname.length > 0 && p.toLowerCase().includes(fname)) {
